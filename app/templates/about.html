@@ -1,0 +1,69 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friendship</title>
+
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
+</head>
+
+<body>
+   <header>
+        <h1>Vasanthpriyen Manojkumar</h1>
+
+        <div class="nav">
+            <ul>
+                <li>
+                    <a href="{% url 'project' %}">Project</a>
+                    <a href="{% url 'signup' %}">signup</a>
+                    <a href="{% url 'login' %}">login</a>
+                    <a href="{% url 'start' %}">start</a>
+                    <a href="{% url 'logout' %}">logout</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="hero">
+        <h2>Friendship</h2>
+    </section>
+
+    <section id="man">
+
+        <div class="img">
+
+            <img src="{% static 'image/vasanth.png' %}" 
+                 alt="Friendship Image" 
+                 width="500">
+
+            <!-- Photo Link Below Image -->
+            <div class="photo-link">
+                <a href="https://photos.app.goo.gl/bi5vpppm1UjkdrDaA" target="_blank">
+                    View Photos 📸
+                </a>
+            </div>
+
+        </div>
+
+        <div class="content">
+
+            <h3>Vasanth Manoj 🫂🫂🫂</h3>
+
+            <p>
+                Friendship is one of the most valuable relationships in human life. A true friend brings happiness, support, trust, and comfort during both good and difficult times. Friendship is not based on money, status, or appearance; it is built on love, care, honesty, and understanding. Every person needs a friend to share feelings, dreams, problems, and joyful moments. Life becomes more meaningful and enjoyable when we have good friends beside us.
+
+A friend is someone who understands us even without many words. They stand with us during success and failure. In school, college, workplace, or neighborhood, friendships are created through communication and shared experiences. Some friendships last for a short time, while some remain strong forever. A real friend never leaves us alone during difficult situations. Instead, they encourage us and help us become stronger.
+
+Friendship begins with trust. Trust is the foundation of every strong friendship. Without trust, misunderstandings can easily arise. Good friends keep secrets safe, speak honestly, and respect each other’s feelings. They never betray one another. When trust grows, the friendship becomes deeper and stronger over time.
+
+Another important quality of friendship is support. True friends motivate us to achieve our goals and dreams. They help us improve ourselves and guide us when we make mistakes. During hard times such as stress, sadness, or failure, friends provide emotional strength. Their comforting words can reduce pain and bring hope. Sometimes even a simple conversation with a friend can make us feel better.
+            </p>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

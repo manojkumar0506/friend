@@ -1,0 +1,17 @@
+h1{
+    text-align: center;
+    background-color: black;
+    color: red;
+}
+.manoj img{
+    width: 300px;
+    }  
+.jonh{
+    display: flex;
+    flex-direction: column;
+}  
+#ak{
+    display: flex;
+    justify-content: space-around;
+    background-color:rgb(117, 236, 117);
+}

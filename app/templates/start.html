@@ -1,0 +1,42 @@
+{% load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/start.css'%}">
+</head>
+ <body>
+    <h1>WEBPAGE</h1>
+    <nav>
+        <li>flipkart</li>
+        <li>minutes</li>
+        <li>travel</li>
+    </nav>
+
+    <div class="search-box">
+        <input type="text" placeholder="moblies,laptop,...etc">
+        <button><a> <img src="{% static 'image/image.png' %}" 
+                 alt="Friendship Image" 
+                 width="30px"></a></button>
+    </div>
+    <div class="manoj">
+    <img src="{% static 'image/filpkart2.png' %}" alt="My Image"  width: 50%>
+    <div class="mano">
+        <img src="{% static 'image/pan.png' %}" alt="My Image"  width:200px>
+        <img src="{% static 'image/filpkart3.png'%}" alt="">
+
+        </div>
+        <h2>suggest for you</h2>
+         <div class="card">
+            <img src="{% static 'image/airbuddes.png'%}" alt="Earbuds">
+            <h3>Earbuds</h3>
+            <p>₹999</p>
+        </div>
+
+</div>
+   
+
+ </body>
+</html>

@@ -1,0 +1,81 @@
+body{
+    background-color: rgb(161, 163, 161);
+}
+h1{
+    background-color: aqua;
+    text-align: center;
+    padding: 10px;
+     box-shadow: black;
+    border-radius:  25px;
+     border: 6px solid rgb(7, 7, 9);
+      border-bottom: 5px solid black;
+
+    
+}
+ nav{
+    display: flex;
+    padding: 8px;
+    justify-content: space-around;
+    list-style: none;
+    margin-top: -25px;
+    border-radius: 35px;
+    font-size: 30px;
+     
+
+}
+nav li{
+    background-color: white;
+    color: black;
+    margin: 8px;
+    border-radius: 7px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2)
+    border-top: 6px dashed rgb(7, 7, 9);
+    border-bottom: 5px solid black;
+}
+.search-box input{
+            width: 90%;
+            margin-top: -25px;
+            padding: 12px;
+            border-radius: 25px;
+            outline: none;
+            font-size: 16px;
+            margin-inline-start: 50px;
+            height: 0;
+            border-top: 4px solid rgb(8, 8, 8);
+            border-bottom: 6px solid rgb(9, 9, 9);
+}
+.manoj img{
+    margin-top: 30px;
+    margin-inline-start: 50px;
+    border-radius: 30px;
+    width: 1240px;
+    height: 300px;
+    border-top: 10px solid rgb(8, 8, 8);
+     border-bottom: 6px solid rgb(9, 9, 9);
+
+}
+.mano img{
+    width: 1240px;
+    height:300px;
+    border-radius:30px ;
+}
+h2{
+     background-color: rgb(55, 59, 59);
+    text-align: center;
+    color: white;
+    padding: 10px;
+     box-shadow: black;
+    border-radius:  25px;
+     border: 6px solid rgb(7, 7, 9);
+      border-bottom: 5px solid black;
+}
+.card img{
+    width: 150px;
+    height: 100px;
+}
+h3{
+    margin-left: 75px;
+}
+p{
+    margin-left: 75px;
+}
